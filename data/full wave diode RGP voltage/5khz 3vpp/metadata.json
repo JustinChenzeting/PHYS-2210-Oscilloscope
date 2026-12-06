@@ -1,0 +1,208 @@
+{
+  "host": "169.254.52.77",
+  "retrieved_at": "2026-11-19T14:01:56.034520-05:00",
+  "transport": "VXI-11",
+  "reference": "https://download.tek.com/manual/TBS2000B-Programmer-Manual-EN-US-077114904.pdf",
+  "channels": {
+    "CH1": {
+      "preamble": {
+        "byte_count": 1,
+        "bit_count": 8,
+        "encoding": "ASCII",
+        "binary_format": "RI",
+        "byte_order": "LSB",
+        "description": "Ch1, DC coupling, 2.000V/div, 100.0us/div, 2000 points, Sample mode",
+        "point_count": 2000,
+        "point_format": "Y",
+        "x_unit": "s",
+        "x_increment": 8e-07,
+        "x_zero": -0.0008,
+        "point_offset": 0.0,
+        "y_unit": "V",
+        "y_multiplier": 0.08,
+        "y_offset": -6.25,
+        "y_zero": 0.0
+      },
+      "settings": {
+        "SCALE": "2.0000",
+        "POSITION": "-250.0000E-3",
+        "OFFSET": "0.0E+0",
+        "COUPLING": "DC",
+        "PROBE:GAIN": "1.0000"
+      },
+      "sample_statistics": {
+        "minimum_v": -0.86,
+        "maximum_v": 0.58,
+        "peak_to_peak_v": 1.44,
+        "mean_v": -0.050280000000000005,
+        "rms_v": 0.4909794293043243,
+        "adc_endpoint_samples": 0
+      }
+    },
+    "CH2": {
+      "preamble": {
+        "byte_count": 1,
+        "bit_count": 8,
+        "encoding": "ASCII",
+        "binary_format": "RI",
+        "byte_order": "LSB",
+        "description": "Ch2, DC coupling, 2.000V/div, 100.0us/div, 2000 points, Sample mode",
+        "point_count": 2000,
+        "point_format": "Y",
+        "x_unit": "s",
+        "x_increment": 8e-07,
+        "x_zero": -0.0008,
+        "point_offset": 0.0,
+        "y_unit": "V",
+        "y_multiplier": 0.08,
+        "y_offset": 7.5,
+        "y_zero": 0.0
+      },
+      "settings": {
+        "SCALE": "2.0000",
+        "POSITION": "300.0000E-3",
+        "OFFSET": "0.0E+0",
+        "COUPLING": "DC",
+        "PROBE:GAIN": "1.0000"
+      },
+      "sample_statistics": {
+        "minimum_v": -0.6,
+        "maximum_v": 0.84,
+        "peak_to_peak_v": 1.44,
+        "mean_v": 0.06431999999999999,
+        "rms_v": 0.5084564878138542,
+        "adc_endpoint_samples": 0
+      }
+    },
+    "CH3": {
+      "preamble": {
+        "byte_count": 1,
+        "bit_count": 8,
+        "encoding": "ASCII",
+        "binary_format": "RI",
+        "byte_order": "LSB",
+        "description": "Ch3, DC coupling, 2.000V/div, 100.0us/div, 2000 points, Sample mode",
+        "point_count": 2000,
+        "point_format": "Y",
+        "x_unit": "s",
+        "x_increment": 8e-07,
+        "x_zero": -0.0008,
+        "point_offset": 0.0,
+        "y_unit": "V",
+        "y_multiplier": 0.08,
+        "y_offset": 3.75,
+        "y_zero": 0.0
+      },
+      "settings": {
+        "SCALE": "2.0000",
+        "POSITION": "150.0000E-3",
+        "OFFSET": "0.0E+0",
+        "COUPLING": "DC",
+        "PROBE:GAIN": "1.0000"
+      },
+      "sample_statistics": {
+        "minimum_v": -1.42,
+        "maximum_v": 1.3800000000000001,
+        "peak_to_peak_v": 2.8,
+        "mean_v": -0.001959999999999996,
+        "rms_v": 0.9927472991653012,
+        "adc_endpoint_samples": 0
+      }
+    },
+    "MATH": {
+      "preamble": {
+        "byte_count": 2,
+        "bit_count": 16,
+        "encoding": "ASCII",
+        "binary_format": "RI",
+        "byte_order": "LSB",
+        "description": "Math, unknown coupling, 2.000V/div, 100.0us/div, 2000 points, Sample mode",
+        "point_count": 2000,
+        "point_format": "Y",
+        "x_unit": "s",
+        "x_increment": 8e-07,
+        "x_zero": -0.0008,
+        "point_offset": 0.0,
+        "y_unit": "V",
+        "y_multiplier": 0.0003125,
+        "y_offset": 0.0,
+        "y_zero": 0.0
+      },
+      "settings": {
+        "VERTICAL:SCALE": "2.0000",
+        "VERTICAL:POSITION": "0.0E+0",
+        "HORIZONTAL:SCALE": "100.0000E-6",
+        "HORIZONTAL:POSITION": "50.0000"
+      },
+      "sample_statistics": {
+        "minimum_v": 0.0,
+        "maximum_v": 0.4,
+        "peak_to_peak_v": 0.4,
+        "mean_v": 0.17352,
+        "rms_v": 0.21589627138975792,
+        "transfer_endpoint_samples": 0
+      },
+      "definition": "CH2-CH1"
+    }
+  },
+  "restoration": {
+    "DATA:SOURCE": {
+      "expected": "CH1",
+      "actual": "CH1",
+      "ok": true
+    },
+    "DATA:ENCDG": {
+      "expected": "SRIBINARY",
+      "actual": "SRIBINARY",
+      "ok": true
+    },
+    "DATA:WIDTH": {
+      "expected": "1",
+      "actual": "1",
+      "ok": true
+    },
+    "DATA:START": {
+      "expected": "374",
+      "actual": "374",
+      "ok": true
+    },
+    "DATA:STOP": {
+      "expected": "1625",
+      "actual": "1625",
+      "ok": true
+    },
+    "MEASUREMENT:IMMED:SOURCE1": {
+      "expected": "CH1",
+      "actual": "CH1",
+      "ok": true
+    },
+    "MEASUREMENT:IMMED:TYPE": {
+      "expected": "PERIOD",
+      "actual": "PERIOD",
+      "ok": true
+    },
+    "HEADER": {
+      "expected": "0",
+      "actual": "0",
+      "ok": true
+    }
+  },
+  "voltage_note": "Volts use the instrument preamble, including its configured probe factor.",
+  "time_note": "Time is relative to the trigger. Retrieval time is not the acquisition timestamp.",
+  "identity": "TEKTRONIX,TBS2074B,C020022,CF:91.1CT FV:v1.31.16; FPGA:v2.18;",
+  "original_query_settings": {
+    "HEADER": "0",
+    "DATA:SOURCE": "CH1",
+    "DATA:ENCDG": "SRIBINARY",
+    "DATA:WIDTH": "1",
+    "DATA:START": "374",
+    "DATA:STOP": "1625",
+    "MEASUREMENT:IMMED:SOURCE1": "CH1",
+    "MEASUREMENT:IMMED:TYPE": "PERIOD"
+  },
+  "acquisition_state_before": "1",
+  "trigger_state_before": "TRIGGER",
+  "acquisition_state_after": "1",
+  "record_status": "Acquisition running or changed; different channels/measurements may be from different records.",
+  "complete": true
+}
