@@ -4,8 +4,12 @@
 
 Saved experimental figures are in [`analysis/`](analysis/). Each figure is available as PNG, SVG, and PDF, with CSV source tables and Python plotting scripts beside it.
 
+The [bridge waveform comparisons](analysis/bridge_waveforms/README.md) show voltage versus time for Schottky, fast-recovery, and silicon outputs using the nominal 5 kHz, 5 Vpp recordings. Their dashed input is a nominal reference. The fast-recovery full-wave dataset includes a separate 4.24 Vpp measured input; inputs for the other selected datasets were not recorded, so equality across diode types is unverified.
+
 | Figure | Preview | PDF |
 | --- | --- | --- |
+| Half-wave input and three-diode outputs versus time | [PNG](analysis/bridge_waveforms/half_wave_waveforms.png) | [PDF](analysis/bridge_waveforms/half_wave_waveforms.pdf) |
+| Full-wave input and three-diode outputs versus time | [PNG](analysis/bridge_waveforms/full_wave_waveforms.png) | [PDF](analysis/bridge_waveforms/full_wave_waveforms.pdf) |
 | Schottky vs. Vishay: relative voltage difference vs. nominal input | [PNG](analysis/2026-11-12_schottky_vishay/relative_difference.png) | [PDF](analysis/2026-11-12_schottky_vishay/relative_difference.pdf) |
 | Schottky vs. Vishay: measured output vs. nominal input | [PNG](analysis/2026-11-12_schottky_vishay/output_vs_input.png) | [PDF](analysis/2026-11-12_schottky_vishay/output_vs_input.pdf) |
 | 120 Ω load current vs. load voltage | [PNG](analysis/2026-11-12_120ohm/load_iv_120ohm.png) | [PDF](analysis/2026-11-12_120ohm/load_iv_120ohm.pdf) |
