@@ -1,0 +1,71 @@
+{
+  "retrieved_at": "2026-12-03T13:41:49.619439-05:00",
+  "host": "169.254.219.124",
+  "transport": "Ethernet VXI-11",
+  "nominal_input_vpp": 4.5,
+  "nominal_input_frequency_hz": 5000,
+  "nominal_settings_source": "User-provided folder label; generator settings not independently verified.",
+  "restoration": {
+    "DATA:SOURCE": {
+      "expected": "CH3",
+      "actual": "CH3",
+      "ok": true
+    },
+    "DATA:ENCDG": {
+      "expected": "SRIBINARY",
+      "actual": "SRIBINARY",
+      "ok": true
+    },
+    "DATA:WIDTH": {
+      "expected": "1",
+      "actual": "1",
+      "ok": true
+    },
+    "DATA:START": {
+      "expected": "374",
+      "actual": "374",
+      "ok": true
+    },
+    "DATA:STOP": {
+      "expected": "1625",
+      "actual": "1625",
+      "ok": true
+    },
+    "HEADER": {
+      "expected": "0",
+      "actual": "0",
+      "ok": true
+    }
+  },
+  "complete": true,
+  "identity": "TEKTRONIX,TBS2074B,C020022,CF:91.1CT FV:v1.31.16; FPGA:v2.18;",
+  "math_configuration": "DUAL;\"CH2-CH1\";2.0000;0.0E+0;\"V\";100.0000E-6;50.0000;\"s\";DB;HANNING;62.5000E+6;0;300.0000E-3;700.0000E-3;\"\"",
+  "waveform_source": "Instrument MATH trace directly; no software channel subtraction",
+  "acquisition_mode": "SAMPLE",
+  "acquisition_state": "1",
+  "preamble": {
+    "byte_count": 2,
+    "bit_count": 16,
+    "encoding": "ASCII",
+    "binary_format": "RI",
+    "byte_order": "LSB",
+    "description": "Math, unknown coupling, 2.000V/div, 100.0us/div, 2000 points, Sample mode",
+    "point_count": 2000,
+    "point_format": "Y",
+    "x_unit": "s",
+    "x_increment": 8e-07,
+    "x_zero": -0.0008,
+    "point_offset": 0.0,
+    "y_unit": "V",
+    "y_multiplier": 0.0003125,
+    "y_offset": 0.0,
+    "y_zero": 0.0
+  },
+  "statistics": {
+    "samples": 2000,
+    "minimum_v": -0.08,
+    "maximum_v": 1.36,
+    "peak_to_peak_v": 1.4400000000000002,
+    "mean_v": 0.726
+  }
+}

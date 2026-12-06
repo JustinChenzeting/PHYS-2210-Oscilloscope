@@ -1,0 +1,8 @@
+channel,measurement,value,unit,status,instrument_response
+CH1,frequency,4996.2,Hz,valid,4996.2
+CH1,period,0.0002001524,s,valid,0.0002001524
+CH1,peak_to_peak,1.44,V,valid,1.44
+CH1,rms,0.5901542,V,valid,0.5901542
+CH1,mean,0.3336286,V,valid,0.3336286
+CH1,minimum,-0.16,V,valid,-0.16
+CH1,maximum,1.28,V,valid,1.28

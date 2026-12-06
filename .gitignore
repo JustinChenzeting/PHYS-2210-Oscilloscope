@@ -1,6 +1,10 @@
 data/*
 !data/half wave Schottky data/
 !data/half wave vishay data/
+!data/half wave in4007 data/
+!data/full wave diode RGP voltage/
+!data/schottky voltage full wave/
+!data/sillicon voltage full wave/
 .venv/
 __pycache__/
 *.py[cod]
